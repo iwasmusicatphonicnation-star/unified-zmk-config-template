@@ -4,6 +4,7 @@
 &glidepoint {
     status = "okay";
     invert-x;
+    sensitivity = "2x";
 };
 &glidepoint_split {
     status = "okay";
